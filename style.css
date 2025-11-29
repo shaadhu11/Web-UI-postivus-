@@ -1,0 +1,355 @@
+body {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+h1, h2 {
+  font-weight: 500; 
+}
+.navbar-nav .nav-link {
+  font-weight: 500;
+  margin-right: 1rem;
+}
+
+
+.quote-btn {
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  color: #000;
+  background: transparent;
+}
+
+.quote-btn:hover {
+  background: #000;
+  color: #fff;
+}
+.hero{
+    padding: 0;
+}
+.hero-content p button{
+    padding-top: 5rem;
+
+} 
+/* .hero img{
+    max-width: 50%;
+} */
+.sss h2{
+  background-color: #B9FF66;
+  border-radius: 6px;
+  text-align: center;
+
+}
+.sss p{
+  max-width: 500px;
+ }
+.ser .card {
+  border-radius: 20px;
+  column-gap: 5rem;
+
+  
+}
+
+.green{
+  background-color: #B9FF66;
+}
+
+.lets{
+  border-radius: 50px;
+  margin-top: 5rem; 
+}
+
+.accordion-item {
+  border: none;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}
+
+
+.accordion-button::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' class='bi bi-plus' viewBox='0 0 16 16'%3E%3Cpath d='M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4'/%3E%3C/svg%3E");
+}
+
+.accordion-button:not(.collapsed)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' class='bi bi-dash' viewBox='0 0 16 16'%3E%3Cpath d='M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8'/%3E%3C/svg%3E");
+  
+}
+
+.accordion-button:not(.collapsed) {
+  
+  color: #000;
+  background-color: #c8ff00;
+}
+
+.accordion-body {
+  background-color: #c8ff00;
+  color: #000;
+  font-size: 0.9rem;
+  padding: 1rem 1.5rem;
+}
+
+.step-number {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-right: 10px;
+}
+
+.accordion-item:first-of-type .accordion-button {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.accordion-item:last-of-type .accordion-button.collapsed {
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.testimonials-section {
+  background-color: #111;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.testimonial-box {
+  border: 1px solid #b7ff47;
+  border-radius: 30px;
+  padding: 2rem;
+  margin: 0 1rem;
+  position: relative;
+  background-color: #111;
+
+}
+
+.testimonial-box::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 15%;
+  transform: translateX(-50%);
+  border-width: 20px 20px 0 20px;
+  border-style: solid;
+  border-color: #b7ff47 transparent transparent transparent;
+}
+
+.testimonial-text {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.testimonial-author {
+  margin-top: 1rem;
+  margin: 50px;
+}
+
+.testimonial-author h6 {
+  color: #b7ff47;
+}
+
+.testimonial-author p {
+  color: #aaa;
+  font-size: 0.85rem;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 30%;
+  opacity: 0.7;
+}
+
+.carousel-indicators .active {
+  background-color: #b7ff47;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(100%);
+}
+
+
+.carousel-inner{
+  display: flex;
+}
+.footer-section {
+  background-color: #0f1012;
+  color: #fff;
+  border-radius: 30px 30px 0 0;
+ 
+}
+
+.footer-logo {
+  font-weight: 300;
+  font-size: 1.5rem;
+  
+}
+
+.contact-label {
+  display: inline-block;
+  background-color: #b7ff47;
+  color: #000;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info p {
+  margin: 0.3rem 0;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.contact-info a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links a {
+  color: #ccc;
+  margin: 0 0.75rem;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: #b7ff47;
+}
+
+.subscribe-box {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 1rem;
+  display: inline-block;
+  width: 100%;
+  max-width: 380px;
+}
+
+.subscribe-box input {
+  flex: 1;
+  background-color: transparent;
+  border: 1px solid #444;
+  color: #fff;
+}
+
+.subscribe-box input::placeholder {
+  color: #888;
+}
+
+.btn-subscribe {
+  background-color: #b7ff47;
+  border: none;
+  color: #000;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-subscribe:hover {
+  background-color: #d4ff70;
+}
+
+.social-icons a {
+  display: inline-block;
+  background-color: #fff;
+  color: #000;
+  width: 34px;
+  height: 34px;
+  text-align: center;
+  line-height: 34px;
+  border-radius: 50%;
+  margin-right: 10px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: #b7ff47;
+  color: #000;
+}
+
+.footer-divider {
+  border-color: #333;
+  margin: 2rem 0 1rem;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.footer-bottom .privacy-link {
+  color: #b7ff47;
+  text-decoration: none;
+}
+
+#mobileCarousel .carousel-item:not(:last-child) hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+  width: 90%;
+  margin: 0 auto;
+}
+
+@media (max-width: 767px){
+    .container{
+      padding: 1rem;
+    }
+    .lets{
+        text-align: center;
+    }
+.lets img{
+    display: none;
+}
+
+.contact{
+    text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+.contact img{
+    display: none;
+}
+.footer-bottom a {
+    margin-top: 0.5rem;
+  }.footer-section {
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center !important;
+    margin-top: 1.5rem;
+    flex-direction: column;
+  }
+
+  .footer-links a {
+    margin: 0.3rem 0;
+  }
+
+  .subscribe-box {
+    margin: 1.5rem auto;
+  }
+
+  .social-icons {
+    margin-top: 1rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    }
+
+ /* .hero img{
+    max-width: auto;
+}    */
+}
